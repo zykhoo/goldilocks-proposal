@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Goldilocks Workshop, ICLR 2027</title>
-<meta name="description" content="Goldilocks’ Workshop on Finding “Just Right” in AI at ICLR 2027, San Francisco. Saturation, allocation and synergy in agentic systems.">
-<link rel="canonical" href="https://zykhoo.github.io/goldilocks-proposal/">
+<title>Goldilocks Workshop at ICLR 2027: Finding “Just Right” in AI</title>
+<meta name="description" content="Goldilocks’ Workshop on Finding “Just Right” in AI at ICLR 2027, San Francisco. Call for papers on saturation, allocation and synergy in agentic AI systems.">
+<link rel="canonical" href="https://goldilocks-workshop.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://zykhoo.github.io/goldilocks-proposal/">
+<meta property="og:url" content="https://goldilocks-workshop.github.io/">
 <meta property="og:title" content="Goldilocks Workshop ICLR 2027">
 <meta property="og:description" content="Finding “just right” in AI: saturation, allocation and synergy.">
-<meta property="og:image" content="https://zykhoo.github.io/goldilocks-proposal/og-image.png">
+<meta property="og:image" content="https://goldilocks-workshop.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Goldilocks’ Workshop on Finding “Just Right” in AI at ICLR 2027">
@@ -82,6 +82,26 @@ section{padding:6rem 0}
 .head{max-width:74ch;margin-bottom:2.75rem}
 #zones .head{max-width:none}
 .lead{font-size:1.15rem;line-height:1.6;color:var(--muted);margin:0}
+
+/* website relocation banner */
+.relocation-banner{
+  width:100%;
+  padding:.9rem 1.25rem;
+  background:var(--honey);
+  color:var(--forest);
+  text-align:center;
+  font-size:1.0625rem;
+  font-weight:600;
+  line-height:1.5;
+  border-bottom:1px solid rgba(30,43,35,.16);
+}
+.relocation-banner a{
+  color:inherit;
+  text-decoration-color:currentColor;
+  overflow-wrap:anywhere;
+}
+.relocation-banner a:hover{color:#000}
+.relocation-banner a:focus-visible{outline-color:var(--forest)}
 
 /* nav */
 .nav{position:sticky;top:0;z-index:10;background:rgba(222,227,207,.9);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
@@ -278,6 +298,8 @@ section{padding:6rem 0}
 .track:nth-child(3){border-top-color:var(--cold)}
 .track h4{margin-bottom:.9rem}
 .len{display:flex;align-items:baseline;gap:.45rem;margin:0 0 1rem;padding-bottom:1rem;border-bottom:1px solid var(--line);color:var(--muted);font-size:.95rem}
+.len.with-opening{flex-wrap:wrap}
+.len.with-opening .opening{margin-left:auto;align-self:center}
 .len.pair{margin-bottom:.7rem;padding-bottom:.7rem;border-bottom-style:dashed}
 .len i{margin-left:auto;font-style:normal;font-size:.85rem;color:var(--muted)}
 .len b{font:400 2.75rem/1 var(--serif);color:var(--forest);letter-spacing:-.02em}
@@ -485,6 +507,11 @@ footer h3{font:600 .74rem/1.2 var(--sans);letter-spacing:.14em;text-transform:up
 <body>
 <a class="skip" href="#zones">Skip to content</a>
 
+<aside class="relocation-banner" aria-label="Website relocation notice">
+  Thank you for visiting this website! We have moved to
+  <a href="https://goldilocks-workshop.github.io/">https://goldilocks-workshop.github.io/</a>.
+</aside>
+
 <nav class="nav" aria-label="Sections">
   <div class="wrap">
     <a class="brand" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 36 C20 36 23 9 32 9 C41 9 44 36 58 36 Z" fill="#E3A72F"/><path d="M5 36 H59 C59 48.5 47.5 56 32 56 C16.5 56 5 48.5 5 36 Z" fill="currentColor"/><rect x="23" y="57.5" width="18" height="3.5" rx="1.75" fill="currentColor"/></svg>Goldilocks @ ICLR 2027</a>
@@ -497,7 +524,6 @@ footer h3{font:600 .74rem/1.2 var(--sans);letter-spacing:.14em;text-transform:up
       <li><a href="#schedule">Program</a></li>
       <li><a href="#organizers">Organizers</a></li>
       <li><a href="#sponsors">Sponsors</a></li>
-      <li><a href="https://github.com/zykhoo/GoldilocksWorkshop" target="_blank" rel="noopener">Audience</a></li>
     </ul>
   </div>
 </nav>
@@ -515,8 +541,8 @@ footer h3{font:600 .74rem/1.2 var(--sans);letter-spacing:.14em;text-transform:up
           <li class="m-day">Full day, in person</li>
         </ul>
         <div class="btns">
-          <a class="btn btn-gold" href="#cfp">Call for papers</a>
-          <a class="btn btn-line" href="#dates">Important dates</a>
+          <a class="btn btn-gold" href="#cfp" data-goatcounter-click="cta: call for papers">Call for papers</a>
+          <a class="btn btn-line" href="#dates" data-goatcounter-click="cta: important dates">Important dates</a>
         </div>
       </div>
 
@@ -632,35 +658,34 @@ footer h3{font:600 .74rem/1.2 var(--sans);letter-spacing:.14em;text-transform:up
     </div>
     <div class="people">
       <article class="person">
-        <div class="mono"><img src="photos/tambe.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/tambe.jpg" alt="Milind Tambe" width="400" height="400" loading="lazy" decoding="async"></div>
         <h3><a href="https://teamcore.seas.harvard.edu/tambe">Milind Tambe</a></h3>
         <p>Gordon McKay Professor of Computer Science</p>
         <p class="aff">Harvard University and Google DeepMind</p>
       </article>
       <article class="person">
-        <div class="mono"><img src="photos/veloso.jpg" alt="" width="250" height="329" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/veloso.jpg" alt="Manuela Veloso" width="250" height="329" loading="lazy" decoding="async"></div>
         <h3><a href="https://www.cs.cmu.edu/~mmv/">Manuela Veloso</a></h3>
         <p>Herbert A. Simon University Professor Emerita</p>
         <p class="aff">Carnegie Mellon University</p>
       </article>
       <article class="person">
-        <div class="mono"><img src="photos/leyton-brown.jpg" alt="" width="355" height="400" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/leyton-brown.jpg" alt="Kevin Leyton-Brown" width="355" height="400" loading="lazy" decoding="async"></div>
         <h3><a href="https://www.cs.ubc.ca/~kevinlb/">Kevin Leyton-Brown</a></h3>
         <p>Professor of Computer Science</p>
         <p class="aff">University of British Columbia</p>
       </article>
       <article class="person">
-        <div class="mono"><img src="photos/balandat.jpg" alt="" width="200" height="200" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/balandat.jpg" alt="Maximilian Balandat" width="200" height="200" loading="lazy" decoding="async"></div>
         <h3><a href="https://scholar.google.com/citations?user=N0iLicUAAAAJ">Maximilian Balandat</a></h3>
         <p>Principal AI Engineer</p>
         <p class="aff">Atomic Machines</p>
       </article>
       <article class="person">
-        <div class="mono"><img src="photos/bosselut.jpg" alt="" width="130" height="130" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/bosselut.jpg" alt="Antoine Bosselut" width="130" height="130" loading="lazy" decoding="async"></div>
         <h3><a href="https://atcbosselut.github.io/">Antoine Bosselut</a></h3>
         <p>Assistant Professor</p>
         <p class="aff">EPFL</p>
-        </div>
       </article>
     </div>
   </div>
@@ -694,8 +719,8 @@ footer h3{font:600 .74rem/1.2 var(--sans);letter-spacing:.14em;text-transform:up
       </article>
       <article class="track">
         <h4>Collaboration Track</h4>
-        <p class="len"><small>Up to</small><b>2</b>pages</p>
-        <p>Builds on an accepted Main or Tiny Papers paper, with at least one original author and at least one new collaborator, so attendees who did not submit can develop ideas with workshop authors. Early-stage ideas without experiments are welcome. These papers are not peer-reviewed; organizers judge them for relevance to the workshop.</p>
+        <p class="len with-opening"><small>Up to</small><b>2</b>pages <span class="chip co opening">Opens 1 Apr 2027</span></p>
+        <p>Builds on an accepted Main or Tiny Papers paper, with at least one original author and at least one new collaborator, so attendees who did not submit can develop ideas with workshop authors. Submissions open when camera-ready copies for the Main and Tiny Papers tracks are due. Early-stage ideas without experiments are welcome. These papers are not peer-reviewed; organizers judge them for relevance to the workshop.</p>
         <p class="chips"><span class="chip due">Due 27 Apr 2027</span><span class="chip prize">Incentive awards</span></p>
       </article>
     </div>
@@ -762,7 +787,7 @@ footer h3{font:600 .74rem/1.2 var(--sans);letter-spacing:.14em;text-transform:up
     <div class="rules-wrap">
       <h3>Submission and review</h3>
       <ul class="rules">
-        <li><strong>Format and review:</strong> Submissions use the ICLR 2027 template.</li>
+        <li><strong>Format and review:</strong> Submissions use the ICLR 2027 template. Each submitted paper must nominate one reciprocal reviewer. </li>
         <li><strong>Novel or ongoing work:</strong> Papers published at archival venues, including the ICLR 2027 main conference, will not be considered.</li>
         <li><strong>AI policy:</strong> All submissions must comply with the ICLR 2027 AI Policy for Authors. AI assistance is permitted, but short and tiny papers must be written primarily by humans.</li>
         <li><strong>Non-archival:</strong> Accepted Main, Tiny and Collaboration Track papers will be hosted publicly on this website and on OpenReview, as a record of the ideas and collaborations developed through the workshop.</li>
@@ -858,49 +883,49 @@ footer h3{font:600 .74rem/1.2 var(--sans);letter-spacing:.14em;text-transform:up
     </div>
     <div class="people">
       <article class="person">
-        <div class="mono"><img src="photos/low.png" alt="" width="400" height="400" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/low.png" alt="Bryan Low Kian Hsiang" width="400" height="400" loading="lazy" decoding="async"></div>
         <h3><a href="https://www.comp.nus.edu.sg/~lowkh/">Bryan Low Kian Hsiang</a></h3>
         <p>Associate Professor and Associate Vice President (AI)</p>
         <p class="aff">National University of Singapore</p>
       </article>
       <article class="person">
-        <div class="mono"><img src="photos/yeo.jpeg" alt="" width="400" height="400" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/yeo.jpeg" alt="Teresa Yeo" width="400" height="400" loading="lazy" decoding="async"></div>
         <h3><a href="https://aserety.github.io/">Teresa Yeo</a></h3>
         <p>Research Scientist</p>
         <p class="aff">Google DeepMind</p>
       </article>
       <article class="person">
-        <div class="mono"><img src="photos/dai.jpeg" alt="" width="180" height="180" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/dai.jpeg" alt="Zhongxiang Dai" width="180" height="180" loading="lazy" decoding="async"></div>
         <h3><a href="https://daizhongxiang.github.io/">Zhongxiang Dai</a></h3>
         <p>Assistant Professor and Presidential Young Fellow</p>
         <p class="aff">CUHK-Shenzhen</p>
       </article>
       <article class="person">
-        <div class="mono"><img src="photos/ling.jpg" alt="" width="270" height="270" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/ling.jpg" alt="Chun Kai Ling" width="270" height="270" loading="lazy" decoding="async"></div>
         <h3><a href="https://lingchunkai.github.io/">Chun Kai Ling</a></h3>
         <p>Sung Kah Kay Assistant Professor</p>
         <p class="aff">National University of Singapore</p>
       </article>
       <article class="person">
-        <div class="mono"><img src="photos/choo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/choo.jpg" alt="Davin Choo" width="400" height="400" loading="lazy" decoding="async"></div>
         <h3><a href="https://davinchoo.com/">Davin Choo</a></h3>
         <p>Postdoctoral Fellow; incoming Assistant Professor at NUS</p>
         <p class="aff">Harvard University</p>
       </article>
       <article class="person">
-        <div class="mono"><img src="photos/verma.png" alt="" width="400" height="400" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/verma.png" alt="Arun Verma" width="400" height="400" loading="lazy" decoding="async"></div>
         <h3><a href="https://arunv3rma.github.io/">Arun Verma</a></h3>
         <p>Postdoctoral Associate</p>
         <p class="aff">Singapore-MIT Alliance for Research and Technology Centre</p>
       </article>
       <article class="person">
-        <div class="mono"><img src="photos/ng.jpg" alt="" width="400" height="387" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/ng.jpg" alt="Lynnette Ng" width="400" height="387" loading="lazy" decoding="async"></div>
         <h3><a href="https://quarbby.github.io/">Lynnette Ng</a></h3>
         <p>Research Scientist</p>
         <p class="aff">Carnegie Mellon University</p>
       </article>
       <article class="person">
-        <div class="mono"><img src="photos/khoo.jpg" alt="" width="200" height="200" loading="lazy" decoding="async"></div>
+        <div class="mono"><img src="photos/khoo.jpg" alt="Khoo Zi-Yu" width="200" height="200" loading="lazy" decoding="async"></div>
         <h3><a href="https://zykhoo.github.io/">Khoo Zi-Yu</a></h3>
         <p>Research Fellow</p>
         <p class="aff">National University of Singapore and AI Singapore</p>
@@ -913,23 +938,23 @@ footer h3{font:600 .74rem/1.2 var(--sans);letter-spacing:.14em;text-transform:up
       </div>
       <div class="people">
         <article class="person">
-          <div class="mono"><img src="photos/ryan.jpeg" alt="" width="215" height="215" loading="lazy" decoding="async"></div>
+          <div class="mono"><img src="photos/ryan.jpeg" alt="Ryan Wei Heng Quek" width="215" height="215" loading="lazy" decoding="async"></div>
           <h3>Ryan Wei Heng Quek</h3>
         </article>
         <article class="person">
-          <div class="mono"><img src="photos/thanh.jpeg" alt="" width="300" height="300" loading="lazy" decoding="async"></div>
+          <div class="mono"><img src="photos/thanh.jpeg" alt="Quang Thanh Tran" width="400" height="400" loading="lazy" decoding="async"></div>
           <h3>Quang Thanh Tran</h3>
         </article>
         <article class="person">
-          <div class="mono"><img src="photos/zhiliang.jpeg" alt="" width="400" height="400" loading="lazy" decoding="async"></div>
+          <div class="mono"><img src="photos/zhiliang.jpeg" alt="Zhiliang Chen" width="400" height="400" loading="lazy" decoding="async"></div>
           <h3>Zhiliang Chen</h3>
         </article>
         <article class="person">
-          <div class="mono"><img src="photos/alfred.jpeg" alt="" width="255" height="255" loading="lazy" decoding="async"></div>
+          <div class="mono"><img src="photos/alfred.jpeg" alt="Alfred Wei Lun Leong" width="255" height="255" loading="lazy" decoding="async"></div>
           <h3>Alfred Wei Lun Leong</h3>
         </article>
         <article class="person">
-          <div class="mono"><img src="photos/shaoyong.jpeg" alt="" width="235" height="235" loading="lazy" decoding="async"></div>
+          <div class="mono"><img src="photos/shaoyong.jpeg" alt="Shao Yong Ong" width="235" height="235" loading="lazy" decoding="async"></div>
           <h3>Shao Yong Ong</h3>
         </article>
       </div>
@@ -1139,5 +1164,16 @@ footer h3{font:600 .74rem/1.2 var(--sans);letter-spacing:.14em;text-transform:up
   onScroll();
 })();
 </script>
+<script>
+// GoatCounter click events (hero buttons are tagged in the HTML): menu, email and outbound links.
+document.querySelectorAll('a[href]').forEach(function (a) {
+  if (a.dataset.goatcounterClick) return;
+  var h = a.getAttribute('href');
+  if (/^https?:/.test(h)) { a.dataset.goatcounterClick = 'out: ' + a.hostname + a.pathname; a.dataset.goatcounterTitle = a.textContent.trim(); }
+  else if (/^mailto:/.test(h)) a.dataset.goatcounterClick = 'email';
+  else if (h.charAt(0) === '#' && a.closest('nav')) a.dataset.goatcounterClick = 'menu: ' + h.slice(1);
+});
+</script>
+<script data-goatcounter="https://goldilocks-workshop.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
